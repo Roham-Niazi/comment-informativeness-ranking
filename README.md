@@ -4,13 +4,6 @@ A bilingual NLP tool that ranks comments by their **relative informativeness** u
 
 The project supports both **English and Persian** comments and provides an interactive Gradio interface for testing the ranking algorithm.
 
-## Demo
-
-🚀 **Try the interactive demo:**
-[Hugging Face Space](#)
-
-> The demo link will be added after deployment.
-
 ## How It Works
 
 The system processes comments according to their language and converts them into TF-IDF vectors.
