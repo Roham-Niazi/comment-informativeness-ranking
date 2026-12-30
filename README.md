@@ -28,6 +28,16 @@ The third comment is likely to receive a higher score because it contains more d
 
 The score is **relative to the provided set of comments** and does not represent the actual quality or usefulness of a comment.
 
+## Understanding the Scores
+
+Each comment receives a TF-IDF-based informativeness score.
+
+The progress bars visualize each score relative to the highest
+score in the current set of comments.
+
+A full bar represents the highest-ranked comment, not an
+absolute informativeness score of 100%.
+
 ## Limitations & Future Work
 
 This project uses TF-IDF as a simple proxy for comment informativeness. Therefore, it does not understand the semantic meaning of comments and does not use labeled training data.
